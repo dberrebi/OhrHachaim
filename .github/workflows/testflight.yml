@@ -124,7 +124,6 @@ jobs:
             CODE_SIGN_STYLE=Automatic \
             CODE_SIGNING_ALLOWED=YES \
             CODE_SIGNING_REQUIRED=YES \
-            "CODE_SIGN_IDENTITY=Apple Distribution" \
             CURRENT_PROJECT_VERSION="${GITHUB_RUN_NUMBER}" \
             COMPILER_INDEX_STORE_ENABLE=NO
 
